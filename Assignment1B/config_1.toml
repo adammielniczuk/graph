@@ -1,0 +1,36 @@
+seed = "42"
+n = "100"
+t1 = "3"
+d_min = "2"
+d_max = "10"
+d_max_iter = "1000"
+t2 = "2"
+c_min = "5"
+c_max = "10"
+c_max_iter = "1000"
+xi = "0.2"
+islocal = "false"
+isCL = "false"
+degreefile = "data/ABCD/degrees_1.dat"
+communitysizesfile = "data/ABCD/community_sizes_1.dat"
+communityfile = "data/ABCD/community_1.dat"
+networkfile = "data/ABCD/network_1.dat"
+
+
+# seed                     # RNG seed, use "" for no seeding
+# n                        # number of vertices in graph
+# t1                       # power-law exponent for degree distribution
+# d_min                    # minimum degree
+# d_max                    # maximum degree
+# d_max_iter               # maximum number of iterations for sampling degrees
+# t2                       # power-law exponent for cluster size distribution
+# c_min                    # minimum cluster size
+# c_max                    # maximum cluster size
+# c_max_iter               # maximum number of iterations for sampling cluster sizes
+# xi                       # fraction of edges to fall in background graph
+# islocal                  # if "true" mixing parameter is restricted to local cluster, otherwise it is global
+# isCL                     # if "false" use configuration model, if "true" use Chung-Lu
+# degreefile               # name of file do generate that contains vertex degrees
+# communitysizesfile       # name of file do generate that contains community sizes
+# communityfile            # name of file do generate that contains assignments of vertices to communities
+# networkfile              # name of file do generate that contains edges of the generated graph
